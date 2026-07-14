@@ -1,0 +1,88 @@
+    * { margin: 0;
+     padding: 0; 
+     box-sizing: border-box; 
+    }
+
+    body {
+      
+      background-size:cover;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: sans-serif;
+      background-attachment:fixed;
+     background-position: center;
+      background-image:url(https://th.bing.com/th/id/R.953295190971f45d3b4eef13c4e9bae4?rik=3LcV7cLsFv9tjQ&riu=http%3a%2f%2fsitegalleria.com%2fwp-content%2fuploads%2f2019%2f08%2fWeb-Development-and-Web-Design-Company.png&ehk=xyRwC2L2Xy%2b0c24o5g6VPkTGDWCWvbOjR7x2m87ApVs%3d&risl=&pid=ImgRaw&r=0) 
+    }
+
+      
+
+    .box {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+      width: 100%;
+      max-width: 320px;
+ }
+    
+
+    h2 {
+      text-align: center;
+      margin-bottom: 24px;
+      color: #1a1a2e;
+      font-size: 1.6rem;
+    }
+
+    label {
+      display: block;
+      font-size: 0.85rem;
+      color: #555;
+      margin-bottom: 5px;
+    }
+    img{
+        align-items: center;
+         }
+
+    input {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+      outline: none;
+      transition: border 0.2s;
+    }
+
+    input:focus { border-color: #4f7ef8; }
+
+    button {
+      width: 100%;
+      padding: 11px;
+      background: #4f7ef8;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      cursor: pointer;
+    
+    }
+
+    button:hover { background: #0933a6; }
+
+    p {
+      text-align: center;
+      margin-top: 16px;
+      font-size: 0.85rem;
+      color: #777;
+    }
+
+    p a { color: #4f7ef8; text-decoration: none; }
+    p a:hover { text-decoration: underline; }
+
+    @media (max-width: 420px) {
+      .box { margin: 16px; padding: 28px 20px; }
+    }
+ 
